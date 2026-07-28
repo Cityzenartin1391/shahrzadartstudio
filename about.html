@@ -1,323 +1,303 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About_Shahrzad_Momenzadeh</title>
-     <link href='https://cdn.boxicons.com/3.0.3/fonts/basic/boxicons.min.css' rel='stylesheet'>
-    <link href='https://cdn.boxicons.com/3.0.3/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahrzad_Painting: About</title>
+<link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<link rel="shortcut icon" href="Logo-removebg-preview.png" type="image/x-icon">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* CONTAINER */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: left;
+    font-family: sans-serif;
+  }
+
+  /* PROFILE Layout */
+  .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 50px;
+    text-align: left;
+  }
+
+  /* ⚡ SANATÇI GÖRSELİ İÇİN ÖZEL ANİMASYONLU ÇERÇEVE VE AURA ⚡ */
+  .profile-img-wrapper {
+    position: relative;
+    display: inline-block;
+    padding: 6px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #d4af37, #c52727, #8a2be2, #d4af37);
+    background-size: 300% 300%;
+    animation: gradientShift 6s ease infinite, floatImage 4s ease-in-out infinite alternate;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s ease;
+    cursor: pointer;
+  }
+
+  .profile-img-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 22px;
+    background: inherit;
+    filter: blur(15px);
+    opacity: 0.6;
+    z-index: -1;
+    animation: gradientShift 6s ease infinite;
+  }
+
+  .profile-img-wrapper:hover {
+    transform: scale(1.04) rotate(1deg) translateY(-8px);
+    box-shadow: 0 25px 50px rgba(212, 175, 55, 0.4), 0 0 30px rgba(197, 39, 39, 0.3);
+  }
+
+  .profile-img-wrapper img {
+    display: block;
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+    background: #fff;
+  }
+
+  /* GÖRSEL ANİMASYON KEYFRAME'LERİ */
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  @keyframes floatImage {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-12px); }
+  }
+
+  /* HEADINGS */
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 2rem;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+
+  h3 {
+    margin: 15px 0 8px;
+  }
+
+  /* PARAGRAPHS AND LISTS */
+  p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+  }
+
+  ul {
+    padding-left: 0;
+    list-style: none;
+    margin: 15px 0;
+  }
+
+  ul li {
+    margin-bottom: 8px;
+  }
+
+  /* COPYRIGHT */
+  .copyright {
+    text-align: center;
+    background: rgb(197, 39, 39);
+    color: white;
+    padding: 10px;
+    margin-top: 15%;
+  }
+
+  /* 🌊 SCROLL REVEAL (KAYDIRMA) ANİMASYONLARI 🌊 */
+  .reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Farklı elemanlara gecikme (staggered effect) eklemek için */
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.3s; }
+</style>
 </head>
 <body>
-    <div class="container">
 
-        <!-- NAVBAR + DROPDOWN -->
+<h1 class="reveal">Shahrzad Art Studio</h1>
+
 <div class="navbar">
-  <a href="index.html">Home <i class='bx bx-home-alt'></i></a>
-  <a href="about.html">About <i class='bx bx-info-circle'></i></a>
+  <div></div>
 
-  <div class="miniature">
-    <a href="#" class="menu-toggle" aria-haspopup="true" aria-expanded="false">
-      Artworks <i class='bx bx-collection'></i>
-    </a>
-    <div class="miniature-box" role="menu" aria-hidden="true">
-      <a class="has-sub">Miniature</a>
-      <div class="submenu">
-        <a href="Iranian_miniature.html">Iranian miniature</a>
-        <a href="figur_miniature.html">Figure miniature</a>
-      </div>
-      <a href="Portrait.html">Portrait</a>
-      <a href="Expressionism.html">Expressionism</a>
-      <a href="motive.html">Motive</a>
-      <a href="Impressionism.html">Impressionism</a>
-    </div>
+  <div class="nav-center">
+    <a href="index.html">Home</a>
+    <a href="Available_Works.html">Available Works</a>
+    <a href="iranian_miniature.html">Contemporary Persian Miniature</a>
+    <a href="Contemporary_Art.html">Contemporary Painting</a>
+    <a href="motive.html">Contemporary Persian Motifs</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About</a>
+  </div>
+
+  <div class="hamburger" id="hamburgerBtn">
+    <i class='bx bx-menu'></i>
   </div>
 </div>
 
-<style>
-/* ---- NAVBAR ---- */
-.navbar {
-  background-color: #00698f;
-  padding: 5px 10px;
-  border-radius: 6px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-}
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-menu" id="closeMenu">✕</button>
+  <a href="index.html">Home</a>
+  <a href="Available_Works.html">Available Works</a>
+  <a href="iranian_miniature.html">Contemporary Persian Miniature</a>
+  <a href="Contemporary_Art.html">Contemporary Painting</a>
+  <a href="motive.html">Contemporary Persian Motifs</a>
+  <a href="contact.html">Contact</a>
+  <a href="about.html">About</a>    
+</div>
+<div class="overlay" id="overlay"></div>
 
-.navbar a {
-  color: #fff;
-  background: rgba(255,255,255,0.06);
-  padding: 8px 12px;
-  border-radius: 6px;
-  text-decoration: none;
-  transition: background 0.18s, transform 0.12s;
-}
-.navbar a:hover {
-  transform: translateY(-2px);
-  background: rgba(255,255,255,0.12);
-}
+<!-- MAIN CONTAINER -->
+<div class="container">
+  
+  <!-- PROFILE SECTION -->
+  <div class="profile">
+    <div class="profile-text reveal delay-1">
+      <h2>About the Artist</h2>
+      <p>Shahrzad Momenzadeh is an Iranian visual artist based in Türkiye. Her practice bridges Persian miniature traditions, ornamental motifs, and contemporary artistic expressions.</p>
+      <p>Her work explores narrative, motif, and form, drawing from historical visual languages while engaging with modern concepts and materials. The motifs in her works are inspired by Persian calligraphy and Iranian illumination (tazhib).</p>
+      <p>Shahrzad's practice includes Persian miniature, contemporary painting, and motif-based works, with a strong focus on visual storytelling and cultural memory.</p>
+    </div>
 
-/* ---- DROPDOWN ---- */
-.miniature {
-  position: relative;
-  display: inline-block;
-}
+    <!-- ANİMASYONLU KADIN GÖRSELİ -->
+    <div class="profile-img-wrapper reveal delay-2">
+      <img src="sh-profile.webp" alt="Shahrzad Momenzadeh">
+    </div>
+  </div>
 
-.miniature-box {
-  position: absolute;
-  top: calc(100% + 6px);
-  left: 0;
-  background: linear-gradient(180deg, #ffffff, #f3fbff);
-  border-radius: 10px;
-  box-shadow: 0 10px 30px rgba(12,30,60,0.18);
-  padding: 6px;
-  min-width: 200px;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(-8px);
-  transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
-  z-index: 999;
-}
+  <!-- ARTIST STATEMENT -->
+  <div class="reveal">
+    <h2>Artist Statement</h2>
+    <p>My artistic practice is shaped by a dynamic dialogue between Persian miniature traditions and contemporary visual language. In my work, the past is not treated as something fixed or distant, but as a living memory—one that can be revisited, transformed, and reimagined within the present. Drawing from the visual structures, narrative qualities, and aesthetic principles of Persian miniature painting, I reinterpret these elements through a personal and contemporary perspective.</p>
+    <p>Influenced by Persian calligraphy and Iranian illumination (tazhib), my work explores the relationship between tradition and contemporaneity through composition, detail, and visual rhythm. Rather than reproducing historical forms, I engage with them conceptually, using the language of contemporary painting to reflect on memory, continuity, and transformation, and to question how cultural heritage can be reactivated within the present.</p>
+  </div>
 
-.miniature-box.open,
-.miniature:hover > .miniature-box {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
+  <!-- EXHIBITIONS -->
+  <div class="reveal">
+    <h2>Selected Exhibitions</h2>
+    <h3>Solo Exhibitions</h3>
+    <ul>
+      <li>2010 – Solo Painting Exhibition, Tehran, Iran</li>
+      <li>2008 – Solo Painting Exhibition, Tehran, Iran</li>
+      <li>2007 – Solo Painting Exhibition, Tehran, Iran</li>
+      <li>2006 – Solo Painting Exhibition, Tehran, Iran</li>
+    </ul>
 
-.miniature-box a {
-  display: block;
-  padding: 8px 12px;
-  color: #01203a;
-  text-decoration: none;
-  border-radius: 6px;
-  transition: background 120ms, color 120ms;
-}
+    <h3>Group Exhibitions</h3>
+    <ul>
+      <li>2011 – Group Painting Exhibition, Tehran, Iran</li>
+      <li>2010 – Group Painting Exhibition, Tehran, Iran</li>
+    </ul>
+  </div>
 
-.miniature-box a:hover {
-  background: linear-gradient(90deg,#e6f6ff,#dfeeff);
-  color: #001525;
-}
+  <!-- AWARDS -->
+  <div class="reveal">
+    <h2>Awards / Recognitions</h2>
+    <ul>
+      <li>2011 – International Visual Arts Competition, Tehran, Iran</li>
+      <li>2011 – Iran Visual Arts Competition, Tehran, Iran</li>
+    </ul>
+  </div>
 
-/* Alt menü (Miniature sağdan açılır) */
-.has-sub {
-  position: relative;
-  cursor: pointer;
-}
-.has-sub::after {
-  content: "▶";
-  position: absolute;
-  right: 10px;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 0.8rem;
-  color: #01203a;
-}
+  <!-- EDUCATION & WORKSHOPS -->
+  <div class="reveal">
+    <h2>Education</h2>
+    <ul>
+      <li>2011 - University of Applied Science and Technology (Culture & Art Unit 7), Tehran, Iran</li>
+    </ul>
 
-.submenu {
-  position: absolute;
-  left: 100%;
-  top: 0;
-  background: linear-gradient(180deg, #ffffff, #f3fbff);
-  border-radius: 10px;
-  box-shadow: 0 10px 30px rgba(12,30,60,0.18);
-  padding: 6px;
-  min-width: 180px;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateX(10px);
-  transition: all 180ms ease;
-  z-index: 1000;
-}
+    <h2>Training & Workshops</h2>
+    <ul>
+      <li>2006–2012 – Workshops in Persian Miniature & Contemporary Painting</li>
+      <li>2001–2011 – Painting training, Tehran, Iran</li>
+    </ul>
+  </div>
 
-.has-sub:hover + .submenu,
-.submenu:hover {
-  opacity: 1;
-  visibility: visible;
-  transform: translateX(0);
-}
-</style>
+</div>
 
+<!-- COPYRIGHT -->
+<div class="copyright">
+  © 2026 Shahrzad Momenzadeh. All rights reserved. | Website Design: Behrouz Mohebi Moghaddam | Website Developed: Artin Mohebi Moghaddam
+</div>
+
+<!-- SCRIPT -->
 <script>
-(function(){
-  const toggles = document.querySelectorAll('.menu-toggle');
-  let isManualOpen = false;
+  // Mobile Menu JS
+  const hamBtn = document.getElementById("hamburgerBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const overlay = document.getElementById("overlay");
+  const closeMenu = document.getElementById("closeMenu");
 
-  function closeAll(){
-    document.querySelectorAll('.miniature-box').forEach(b=>{
-      b.classList.remove('open');
-      b.setAttribute('aria-hidden','true');
-    });
-    toggles.forEach(t => t.setAttribute('aria-expanded','false'));
-    isManualOpen = false;
+  function openMenu() {
+    mobileMenu.classList.add("active");
+    overlay.classList.add("active");
   }
 
-  toggles.forEach(toggle => {
-    const container = toggle.closest('.miniature');
-    const box = container.querySelector('.miniature-box');
-    let leaveTimer;
+  function closeMenuFn() {
+    mobileMenu.classList.remove("active");
+    overlay.classList.remove("active");
+  }
 
-    function openBox(){
-      closeAll();
-      box.classList.add('open');
-      toggle.setAttribute('aria-expanded','true');
-      box.setAttribute('aria-hidden','false');
-    }
-    function closeBox(){
-      if (isManualOpen) return;
-      box.classList.remove('open');
-      toggle.setAttribute('aria-expanded','false');
-      box.setAttribute('aria-hidden','true');
-    }
+  hamBtn.addEventListener("click", openMenu);
+  closeMenu.addEventListener("click", closeMenuFn);
+  overlay.addEventListener("click", closeMenuFn);
 
-    toggle.addEventListener('click', function(e){
-      e.preventDefault();
-      if (box.classList.contains('open') && isManualOpen) {
-        closeAll();
-      } else {
-        openBox();
-        isManualOpen = true;
-      }
-    });
-
-    container.addEventListener('mouseenter', function(){
-      if (!isManualOpen) {
-        clearTimeout(leaveTimer);
-        openBox();
-      }
-    });
-    container.addEventListener('mouseleave', function(){
-      if (!isManualOpen) {
-        leaveTimer = setTimeout(closeBox, 500);
-      }
-    });
+  document.querySelectorAll(".mobile-menu a").forEach(link => {
+    link.addEventListener("click", closeMenuFn);
+  });
+  
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") closeMenuFn();
   });
 
-  document.addEventListener('click', function(e){
-    if (!e.target.closest('.miniature')) closeAll();
+  // 🚀 SCROLL REVEAL INTERSECTION OBSERVER
+  const revealElements = document.querySelectorAll('.reveal');
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+      }
+    });
+  }, {
+    threshold: 0.15 // Elemanın %15'i göründüğünde tetiklenir
   });
-  document.addEventListener('keydown', function(e){
-    if (e.key === 'Escape') closeAll();
+
+  revealElements.forEach(element => {
+    revealObserver.observe(element);
   });
-})();
 </script>
 
-        <div class="content">
-
-            <img src="Shahrzad Picture 03.jpg" alt="SHAHRZAD MOMENZADEH">
-
-        <h1>
-            👩‍🎨 About the Artist
-        </h1>
-
-            <p style="font-family: Cursive; font-size: 1.1rem; color: rgb(0, 65, 131);">
-                    Shahrzad Momenzadeh is an Iranian painter whose art combines the elegance of traditional miniature with the expressive power of modern techniques.
-                    Her work captures the delicate balance between discipline and freedom — between the detailed precision of classical art and the spontaneous emotion of contemporary expression.
-
-                    Inspired by Persian mythology, poetry, and human emotion, Shahrzad’s paintings explore themes of identity, femininity, and the invisible connections between nature and spirit.
-                    Each piece reflects her belief that art is not only seen but also felt — a bridge between imagination and reality.
-
-                    Her works have been exhibited in Turkey and are available internationally through Saatchi Art and other art platforms.
-
-                    “Every brushstroke is a fragment of memory, a whisper from another world.”
-
-                    For exhibitions, collaborations, or commissions, please get in touch.
-            </p>
-        </div>
-
-        <div class="hr01">
-            <hr>
-        </div>
-
-        <h1 style="font-family: verdana; color: hsl(180, 100%, 22%);">
-            EXHIBITIONS:
-        </h1>
-
-        <p style="font-family: Cursive; font-size: 1.1rem; color: rgb(0, 36, 71);">
-          • 2015 – Participation in the Painting Biennale  <br>
-          • 2008 to 2013 – Several group and solo exhibitions at Niyavaran art Gallery, Tehran   <br>
-          • 2011 – Group Painting Exhibition, Tehran, Iran  <br>
-          • 2010 – Group Painting Exhibition, Tehran, Iran  <br>
-          • 2010 – Solo Painting Exhibition, Tehran, Iran <br>
-          • 2008 – Solo Painting Exhibition, Tehran, Iran <br>
-          • 2007 – Solo Painting Exhibition, Tehran, Iran   <br> 
-          • 2006 – Solo Painting Exhibition, Tehran, Iran   <br>
-        </p>
-
-        <!-- ✨ FOOTER SECTION ✨ -->
-        <footer class="footer">
-          <p><strong>Program Manager & Coordination:</strong> Behrouz Mohebimoghaddam</p>
-          <p><strong>Website Design:</strong> Artin Mohebimoghaddam</p>
-          <p class="special">💫 Special thanks to my son, <strong>Artin Mohebi Moghaddam</strong>, for designing and bringing this website to life with creativity and skill.</p>
-        </footer>
-
-    </div>
 </body>
 </html>
-
-<style>
-    .navbar a{
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 1.2rem;
-    text-decoration: none;
-    padding-left: 45px;
-    color:rgb(27, 0, 80);
-}
-
-.navbar{
-    background-color: #00698f;
-    padding: 5px;
-    border-radius: 4px;
-}
-
-.content h1{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: rgb(0, 51, 102);
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
-}
-
-.content p{
-    font-family: Cursive;
-    font-size: 1.1rem;
-    color: rgb(0, 65, 131);
-}
-
-body{
-    background-color: #828e9b54;
-    margin: 20px;
-}
-
-.content img{
-    border-radius: 100%;
-    width: 250px;
-    height: auto;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
-}
-
-/* ---- Footer ---- */
-.footer {
-  margin-top: 50px;
-  background: linear-gradient(90deg, #005f80, #007b9e);
-  color: #fff;
-  text-align: center;
-  padding: 25px 10px;
-  border-radius: 12px;
-  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-.footer p {
-  margin: 8px 0;
-  font-size: 1rem;
-  line-height: 1.6;
-}
-
-.footer .special {
-  margin-top: 15px;
-  font-style: italic;
-  font-size: 1.05rem;
-  color: #eafcff;
-}
-</style>
